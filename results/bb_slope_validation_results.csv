@@ -1,0 +1,6 @@
+scenario,config,ma_type,ma_period,slope_threshold,total_trades,sharpe,total_return,max_dd,mc_p_positive,mc_sharpe_ci_low,mc_sharpe_ci_high,wf_avg_sharpe,wf_consistency
+B,"SMA-30, slope>0.20%",SMA,30,0.2,1158,1.22,289.0,20.3,100.0,0.63,2.01,1.05,100.0
+A,"SMA-30, slope>0.20%",SMA,30,0.2,988,1.21,240.9,18.7,99.9,0.57,1.99,1.18,75.0
+B,"EMA-50, slope>0.05%",EMA,50,0.05,2238,1.17,362.7,17.2,99.9,0.48,1.95,0.92,100.0
+A,"SMA-20, slope>0.00%",SMA,20,0.0,2270,1.16,318.2,15.2,100.0,0.44,2.0,1.09,100.0
+B,"EMA-50, slope>0.00%",EMA,50,0.0,3152,1.16,427.3,25.5,100.0,0.5,1.98,0.86,75.0
