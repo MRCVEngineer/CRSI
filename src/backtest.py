@@ -62,8 +62,8 @@ def main():
                        help='CRSI overbought threshold (default: 70)')
     parser.add_argument('--max-hold', type=int, default=15,
                        help='Maximum hold bars (default: 15)')
-    parser.add_argument('--position-size', type=float, default=0.5,
-                       help='Position size as fraction (default: 0.5)')
+    parser.add_argument('--position-size', type=float, default=1.0,
+                       help='Position size as fraction (default: 1.0)')
     args = parser.parse_args()
 
     print("=" * 100)

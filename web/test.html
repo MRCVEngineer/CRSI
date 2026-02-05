@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Chart Test</title>
+    <script src="https://unpkg.com/lightweight-charts@4.2.0/dist/lightweight-charts.standalone.production.js"></script>
+    <style>
+        #chart { width: 800px; height: 400px; background: #1a1a1a; }
+    </style>
+</head>
+<body style="background: #0a0a0a; padding: 20px;">
+    <h1 style="color: white;">Minimal Chart Test</h1>
+    <div id="chart"></div>
+    <script>
+        // Create chart
+        const chart = LightweightCharts.createChart(document.getElementById('chart'), {
+            width: 800,
+            height: 400,
+            layout: {
+                background: { type: 'solid', color: '#1a1a1a' },
+                textColor: '#d1d4dc',
+            }
+        });
+
+        // Add candlestick series
+        const candleSeries = chart.addCandlestickSeries();
+
+        // Load real data
+        fetch('data.csv')
+            .then(r => r.text())
+            .then(csv => {
+                const lines = csv.trim().replace(/\r\n/g, '\n').split('\n');
+                const data = [];
+                for (let i = 1; i < Math.min(lines.length, 500); i++) {
+                    const [time, open, high, low, close] = lines[i].split(',');
+                    data.push({
+                        time: parseInt(time),
+                        open: parseFloat(open),
+                        high: parseFloat(high),
+                        low: parseFloat(low),
+                        close: parseFloat(close)
+                    });
+                }
+                console.log('Loaded', data.length, 'bars');
+                console.log('First bar:', data[0]);
+                candleSeries.setData(data);
+                chart.timeScale().fitContent();
+            });
+    </script>
+</body>
+</html>

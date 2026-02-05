@@ -1,0 +1,6 @@
+config,total_trades,sharpe,total_return,max_dd,mc_p_positive,mc_sharpe_ci_low,mc_sharpe_ci_high
+Fixed 2.0%,1209,0.96,391.8,20.9,99.8,0.31,1.61
+Fixed 2.5%,1193,0.96,441.5,25.9,99.8,0.32,1.63
+Fixed 3.0%,1182,0.98,503.1,27.7,99.9,0.35,1.66
+Fixed 1.5%,1234,0.8,218.3,24.4,99.0,0.13,1.41
+ATR 2.0x,1149,0.95,552.6,29.3,99.8,0.27,1.67

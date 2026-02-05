@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRSI Strategy Dashboard - BTCUSDT 4H</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- TradingView Lightweight Charts -->
+    <script src="https://unpkg.com/lightweight-charts@4.2.0/dist/lightweight-charts.standalone.production.js"></script>
+
+    <!-- External Stylesheet -->
+    <link rel="stylesheet" href="styles.css?v=4">
+</head>
+<body>
+    <div class="dashboard">
+        <!-- Header -->
+        <header class="header">
+            <h1 class="header__title">CRSI Strategy Dashboard</h1>
+            <span class="header__symbol">BTCUSDT 4H</span>
+        </header>
+
+        <!-- Stats Summary -->
+        <section class="stats-summary">
+            <div class="stat-card">
+                <span class="stat-card__label">Total Trades</span>
+                <span class="stat-card__value" id="stat-total-trades">--</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-card__label">Win Rate</span>
+                <span class="stat-card__value" id="stat-win-rate">--</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-card__label">Total Return</span>
+                <span class="stat-card__value" id="stat-total-return">--</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-card__label">Sharpe Ratio</span>
+                <span class="stat-card__value" id="stat-sharpe">--</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-card__label">Max Drawdown</span>
+                <span class="stat-card__value" id="stat-max-dd">--</span>
+            </div>
+        </section>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Control Panel -->
+            <aside class="control-panel">
+                <h2 class="control-panel__title">Controls</h2>
+
+                <!-- Trade Type Toggle -->
+                <div class="control-group">
+                    <label class="control-label">Trade Type</label>
+                    <div class="toggle-group">
+                        <button class="toggle-btn active" id="btn-long" data-type="long">Long</button>
+                        <button class="toggle-btn" id="btn-short" data-type="short">Short</button>
+                        <button class="toggle-btn" id="btn-all" data-type="all">All</button>
+                    </div>
+                </div>
+
+                <!-- Min PnL Filter -->
+                <div class="control-group">
+                    <label class="control-label">
+                        Min PnL Filter: <span id="min-pnl-value">-100%</span>
+                    </label>
+                    <input type="range"
+                           class="slider"
+                           id="min-pnl-slider"
+                           min="-100"
+                           max="100"
+                           value="-100"
+                           step="1">
+                </div>
+
+                <!-- Indicator Toggles -->
+                <div class="control-group">
+                    <label class="control-label">Indicators</label>
+                    <div class="checkbox-group">
+                        <label class="checkbox-item">
+                            <input type="checkbox" id="show-crsi" checked>
+                            <span class="checkbox-custom"></span>
+                            <span class="checkbox-label">Show CRSI</span>
+                        </label>
+                        <label class="checkbox-item">
+                            <input type="checkbox" id="show-ema200" checked>
+                            <span class="checkbox-custom"></span>
+                            <span class="checkbox-label">Show EMA(200)</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Reset Button -->
+                <button class="btn-reset" id="btn-reset">Reset Filters</button>
+            </aside>
+
+            <!-- Chart Container -->
+            <section class="chart-section">
+                <div class="chart-container">
+                    <div id="price-chart" class="chart"></div>
+                    <div id="crsi-chart" class="chart chart--indicator"></div>
+                </div>
+            </section>
+
+            <!-- Trade List Panel -->
+            <aside class="trade-panel">
+                <h2 class="trade-panel__title">Trade History</h2>
+                <div class="trade-panel__header">
+                    <span>Type</span>
+                    <span>Entry</span>
+                    <span>Exit</span>
+                    <span>PnL</span>
+                </div>
+                <div class="trade-list" id="trade-list">
+                    <!-- Trades will be populated by JavaScript -->
+                </div>
+            </aside>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p class="footer__text">CRSI Trading Strategy Backtest Results</p>
+        </footer>
+    </div>
+
+    <!-- External JavaScript -->
+    <script src="app.js?v=16"></script>
+</body>
+</html>

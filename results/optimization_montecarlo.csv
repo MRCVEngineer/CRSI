@@ -1,0 +1,6 @@
+config,sharpe,mc_p_positive,mc_ci_low,mc_ci_high,wf_consistency
+"CRSI(35/80), Exit(50/50), Hold=4, SMA-20, Slope>0.20%, pp=0.3/0.7",0.82,99.1,0.14,2.05,100.0
+"CRSI(30/80), Exit(50/50), Hold=4, SMA-20, Slope>0.20%, pp=0.3/0.7",0.81,99.0,0.14,2.08,100.0
+"CRSI(35/80), Exit(50/50), Hold=6, SMA-20, Slope>0.20%, pp=0.3/0.7",0.8,98.8,0.1,2.04,100.0
+"CRSI(35/80), Exit(50/50), Hold=5, SMA-20, Slope>0.20%, pp=0.3/0.7",0.8,99.1,0.12,2.05,100.0
+"CRSI(30/80), Exit(50/50), Hold=6, SMA-20, Slope>0.20%, pp=0.3/0.7",0.8,98.9,0.12,2.04,100.0

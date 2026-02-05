@@ -1,0 +1,5 @@
+,config,trades,win_rate,total_return,sharpe,max_dd,mc_p_positive,mc_ci_low,mc_ci_high,wf_avg_sharpe,wf_consistency,wf_min_sharpe
+Optimized (with BB slope),"CRSI(35/85), Exit(65/50), Hold=3, SMA-30, slope>0.20%",884,68.7,1546.6,1.56,20.4,100.0,0.93,2.32,1.5325,87.5,0.01
+Optimized (NO BB slope),"CRSI(35/85), Exit(65/50), Hold=3, No slope filter",4792,65.9,231.3,0.56,64.6,94.2,-0.13,1.23,0.435,50.0,-0.82
+Web Dashboard params,"CRSI(35/85), Exit(65/50), Hold=3, No slope filter",4792,65.9,231.3,0.56,64.6,94.7,-0.12,1.22,0.435,50.0,-0.82
+Current Baseline,"CRSI(30/70), Exit(50/50), Hold=15, SMA-30, slope>0.20%",1158,70.1,1205.0,1.22,37.7,100.0,0.6,2.02,1.03625,75.0,-1.33

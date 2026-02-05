@@ -36,10 +36,9 @@ env/
 # Jupyter
 .ipynb_checkpoints/
 
-# Data files (add your own)
-# Uncomment if you don't want to track data
-# data/*.csv
-# data/*.parquet
+# Data files - keep only 4h data
+data/BTCUSDT_15m.csv
+data/BTCUSDT_1h.csv
 
 # Results (optional - you may want to track these)
 # results/
